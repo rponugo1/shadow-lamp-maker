@@ -8,7 +8,9 @@ It runs in your browser as a single HTML file. Nothing to install, and your pict
 
 ## Try it
 
-1. Download [`index.html`](index.html) and open it in any modern desktop browser.
+**[Open the tool](https://rponugo1.github.io/shadow-lamp-maker/)**, or download [`index.html`](index.html) and open it in any modern desktop browser.
+
+1. Open the tool on a computer.
 2. Drop in a silhouette, or click **Sample tree**.
 3. Look around the 3D preview, then click **Download panels**.
 
